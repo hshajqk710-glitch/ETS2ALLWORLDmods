@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ETS2 ALL WORLD MODS — сборка 62 карт</title>
+  <meta name="description" content="Большая сборка Euro Truck Simulator 2: 62 карты мира, готовые профили, авто-распаковщик. 103 ГБ, 54 тома.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="bg-glow bg-glow--a" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--b" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="ETS2 ALL WORLD MODS">
+        <span class="brand__mark">E2</span>
+        <span class="brand__text">
+          <span class="brand__title">ALL WORLD MODS</span>
+          <span class="brand__sub">Euro Truck Simulator 2</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Навигация">
+        <a href="#about">О сборке</a>
+        <a href="#media">Видео и карта</a>
+        <a href="#unpacker">Распаковщик</a>
+        <a class="nav__cta" href="#download">Скачать</a>
+      </nav>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-mobile">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="nav-mobile">
+      <div class="container nav-mobile__inner">
+        <a href="#about">О сборке</a>
+        <a href="#media">Видео и карта</a>
+        <a href="#unpacker">Распаковщик</a>
+        <a href="#download">Скачать</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            Мегасборка карт для Euro Truck Simulator 2
+          </p>
+          <h1 class="hero__title">
+            <span class="hero__title-top">Весь мир</span>
+            <span class="hero__title-main">в одной <span class="text-accent">сборке ETS2</span></span>
+          </h1>
+          <p class="hero__lead">
+            62 карты, объединённые в один большой мир. Готовые профили с деньгами и прокачкой,
+            фирменный авто-распаковщик и понятная установка — без ручной возни с архивами.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#download">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Перейти к скачиванию
+            </a>
+            <a class="btn btn--ghost" href="#unpacker">
+              Как это распаковать
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="hero__trust">
+            <div class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Готовые профили внутри</span>
+            </div>
+            <div class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4 4 10-9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Авто-распаковка 54 частей</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="poster-card">
+            <div class="poster-card__frame">
+              <div class="poster-art">
+                <div class="poster-art__map" aria-hidden="true">
+                  <svg viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img">
+                    <defs>
+                      <linearGradient id="pSky" x1="0" x2="0" y1="0" y2="1">
+                        <stop offset="0%" stop-color="#1e3f5f"/>
+                        <stop offset="100%" stop-color="#0b1520"/>
+                      </linearGradient>
+                      <linearGradient id="pRoad" x1="0" x2="0" y1="0" y2="1">
+                        <stop offset="0%" stop-color="#3a3f46"/>
+                        <stop offset="100%" stop-color="#171a1f"/>
+                      </linearGradient>
+                      <radialGradient id="pGlow" cx="50%" cy="30%" r="60%">
+                        <stop offset="0%" stop-color="#f0a34a" stop-opacity="0.35"/>
+                        <stop offset="100%" stop-color="#f0a34a" stop-opacity="0"/>
+                      </radialGradient>
+                      <filter id="soft"><feGaussianBlur stdDeviation="1.5"/></filter>
+                    </defs>
+                    <rect width="800" height="520" fill="url(#pSky)"/>
+                    <rect width="800" height="520" fill="url(#pGlow)"/>
+                    <!-- stars/dots -->
+                    <g fill="#d7e8fb" opacity="0.45">
+                      <circle cx="70" cy="60" r="1.5"/><circle cx="180" cy="40" r="1"/><circle cx="340" cy="75" r="1.5"/><circle cx="560" cy="35" r="1"/><circle cx="700" cy="80" r="1.5"/><circle cx="640" cy="120" r="1"/>
+                    </g>
+                    <!-- distant terrain -->
+                    <path d="M0 260 L90 220 L180 245 L290 190 L390 225 L500 170 L620 210 L720 180 L800 200 L800 520 L0 520 Z" fill="#152538"/>
+                    <path d="M0 310 L120 280 L240 300 L360 255 L470 285 L590 245 L700 275 L800 255 L800 520 L0 520 Z" fill="#101d2c"/>
+                    <!-- route lines on map -->
+                    <g fill="none" stroke="#f0a34a" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 8" opacity="0.85">
+                      <path d="M120 360 C 220 320, 340 330, 420 290 S 600 250, 700 280"/>
+                      <path d="M420 290 C 430 340, 460 370, 520 390"/>
+                      <path d="M250 340 C 260 390, 280 420, 320 440"/>
+                    </g>
+                    <g fill="#ffcc7a" stroke="#fff" stroke-width="1.5">
+                      <circle cx="120" cy="360" r="5"/><circle cx="420" cy="290" r="5"/><circle cx="700" cy="280" r="5"/>
+                      <circle cx="520" cy="390" r="5"/><circle cx="320" cy="440" r="5"/>
+                    </g>
+                    <!-- road -->
+                    <rect x="0" y="405" width="800" height="115" fill="url(#pRoad)"/>
+                    <g fill="#e8bf63" opacity="0.75">
+                      <rect x="30" y="458" width="70" height="5" rx="2"/>
+                      <rect x="140" y="458" width="70" height="5" rx="2"/>
+                      <rect x="250" y="458" width="70" height="5" rx="2"/>
+                      <rect x="360" y="458" width="70" height="5" rx="2"/>
+                      <rect x="470" y="458" width="70" height="5" rx="2"/>
+                      <rect x="580" y="458" width="70" height="5" rx="2"/>
+                      <rect x="690" y="458" width="70" height="5" rx="2"/>
+                    </g>
+                    <!-- truck -->
+                    <g transform="translate(210,300)">
+                      <rect x="0" y="45" width="240" height="72" rx="6" fill="#d14a3a"/>
+                      <rect x="10" y="55" width="200" height="10" rx="2" fill="#b33a2d"/>
+                      <rect x="220" y="12" width="120" height="105" rx="8" fill="#e05a4a"/>
+                      <rect x="236" y="26" width="58" height="36" rx="4" fill="#b9def5"/>
+                      <rect x="300" y="26" width="24" height="36" rx="4" fill="#9fcce8"/>
+                      <rect x="322" y="74" width="20" height="12" rx="3" fill="#ffe08a"/>
+                      <rect x="224" y="74" width="10" height="30" rx="2" fill="#c44a3d"/>
+                      <circle cx="75" cy="122" r="28" fill="#1a1d22"/><circle cx="75" cy="122" r="12" fill="#8a9199"/>
+                      <circle cx="270" cy="122" r="28" fill="#1a1d22"/><circle cx="270" cy="122" r="12" fill="#8a9199"/>
+                      <circle cx="330" cy="122" r="28" fill="#1a1d22"/><circle cx="330" cy="122" r="12" fill="#8a9199"/>
+                    </g>
+                    <!-- top label -->
+                    <text x="400" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#c9d8e8" letter-spacing="8">EURO TRUCK SIMULATOR 2</text>
+                    <text x="400" y="130" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="78" fill="#f5f7fa" letter-spacing="2">ALL WORLD</text>
+                    <text x="400" y="200" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="86" fill="#f0a34a" letter-spacing="6">MODS</text>
+                    <rect x="285" y="222" width="230" height="44" rx="8" fill="rgba(0,0,0,0.35)" stroke="#f0a34a" stroke-width="1.5"/>
+                    <text x="400" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#fff" letter-spacing="5">COMBO • 62 КАРТЫ</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="poster-card__meta">
+              <span class="meta-pill"><span class="meta-pill__dot"></span>Сборка готова к установке</span>
+              <span class="meta-pill meta-pill--muted">v1.53.x</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-strip">
+          <div class="stat">
+            <div class="stat__value">62</div>
+            <div class="stat__label">карты в сборке</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">103 <small>ГБ</small></div>
+            <div class="stat__label">в архивах</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">54</div>
+            <div class="stat__label">части архива</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">144 <small>ГБ</small></div>
+            <div class="stat__label">после распаковки</div>
+          </div>
+        </div>
+      </div>
+    </section>    <!-- ABOUT / BLOCK 1 -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>О сборке</p>
+            <h2 class="section__title">Всё, что нужно знать <span class="text-accent">перед установкой</span></h2>
+          </div>
+          <p class="section__desc">Одна большая карта мира для ETS2: карты, профили и понятная установка через наш распаковщик.</p>
+        </div>
+
+        <div class="bento">
+          <article class="card card--specs">
+            <div class="card__label">Характеристики</div>
+            <h3 class="card__title">Карточка сборки</h3>
+            <div class="spec-list">
+              <div class="spec-row">
+                <span class="spec-row__key">Версия игры</span>
+                <span class="spec-row__val">1.53.x <span class="muted">(уточните под ваш билд)</span></span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-row__key">Размер в архивах</span>
+                <span class="spec-row__val"><strong>103 ГБ</strong> (54 тома)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-row__key">После распаковки</span>
+                <span class="spec-row__val"><strong>144 ГБ</strong></span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-row__key">Профили</span>
+                <span class="spec-row__val">Вшиты готовые профили с деньгами и прокачкой</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-row__key">Состав</span>
+                <span class="spec-row__val">62 карты + порядок загрузки</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-row__key">Установка</span>
+                <span class="spec-row__val">Через фирменный авто-распаковщик</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--about">
+            <div class="card__label">Описание</div>
+            <h3 class="card__title">Один мир вместо десятка отдельных сборок</h3>
+            <p class="card__text">
+              <strong>ETS2 ALL WORLD MODS</strong> — комбинированная сборка карт для Euro Truck Simulator 2,
+              собранная для тех, кто хочет ехать не по одному региону, а по целому миру в одной игре.
+              Сборка упакована в 54 тома и распаковывается одной утилитой — без ручной возни с каждым архивом.
+            </p>
+            <div class="tag-list">
+              <span class="tag">ProMods</span>
+              <span class="tag">RusMap</span>
+              <span class="tag">Южный регион</span>
+              <span class="tag">Сибирь</span>
+              <span class="tag">Great Steppe</span>
+              <span class="tag">RoExtended</span>
+              <span class="tag">Южная Америка</span>
+              <span class="tag">+ связки/фиксы</span>
+            </div>
+
+            <div class="notice notice--warn">
+              <div class="notice__icon" aria-hidden="true">!</div>
+              <div class="notice__body">
+                <strong>Важно:</strong> архивов много (54 части). Не распаковывайте их вручную — используйте
+                <a class="link-accent" href="#unpacker">нашу программу-распаковщик</a>.
+              </div>
+            </div>
+
+            <div class="notice notice--info" style="margin-top:12px;">
+              <div class="notice__icon notice__icon--info" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 8v5m0 3h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <div class="notice__body">
+                <strong>Нужны все DLC:</strong> для корректной работы сборки должны быть установлены все дополнения ETS2. Если у вас их нет — <a class="link-accent" href="https://www.playground.ru/euro_truck_simulator_2/cheat/ets_2_dlc_unlocker_razblokirovschik_dopolnenij_1_62_4_2s_steam_nicholaspooh-1660372" target="_blank" rel="noopener">скачайте DLC Unlocker</a>.
+              </div>
+            </div>
+          </article>
+
+          <article class="card card--maps">
+            <div class="accordion">
+              <button class="accordion__trigger" id="acc-maps-btn" aria-expanded="false" aria-controls="acc-maps">
+                <span class="accordion__left">
+                  <span class="accordion__icon">+</span>
+                  <span class="accordion__title">Показать полный список всех 62 карт</span>
+                </span>
+                <span class="accordion__chev" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+              </button>
+              <div class="accordion__panel" id="acc-maps" role="region" aria-labelledby="acc-maps-btn">
+                <div class="accordion__content">
+                  <ol class="maps-columns">
+                    <li>ProMods Europe</li>
+                    <li>ProMods Middle-East Add-on</li>
+                    <li>RusMap</li>
+                    <li>Southern Region (Южный регион)</li>
+                    <li>Russian Open Spaces (Российские просторы)</li>
+                    <li>Great Steppe (Великая степь)</li>
+                    <li>SibirMap (Сибирь)</li>
+                    <li>Volga Map</li>
+                    <li>Ural Map</li>
+                    <li>Altai Map</li>
+                    <li>Far East Map (Дальний Восток)</li>
+                    <li>Kirov Map</li>
+                    <li>Southeast Asia Map</li>
+                    <li>RoExtended</li>
+                    <li>RoExtended Free</li>
+                    <li>Poland Rebuilding</li>
+                    <li>AZGE (Azerbaijan/Georgia)</li>
+                    <li>Caucasus / Кавказ</li>
+                    <li>Trans-Siberian Truckway</li>
+                    <li>Off the Grid</li>
+                    <li>EAA Brazil Map</li>
+                    <li>MAPA EAA</li>
+                    <li>Rutas Mortales</li>
+                    <li>Red Sea Map</li>
+                    <li>Maghreb Map</li>
+                    <li>North Africa (связка)</li>
+                    <li>JRR (Java Road Revolution)</li>
+                    <li>Grand Utopia</li>
+                    <li>Iberia Rebuild (community)</li>
+                    <li>Pyla Map</li>
+                    <li>Emden/Ferry add-ons</li>
+                    <li>Finnmark / Север</li>
+                    <li>ScandinaviaMod</li>
+                    <li>Island Map (Исландия)</li>
+                    <li>Greenland add-on</li>
+                    <li>Project Balkans</li>
+                    <li>West Balkans add-on</li>
+                    <li>Bulgaria in Focus</li>
+                    <li>Romania Extended</li>
+                    <li>Ukraine Expansion</li>
+                    <li>Belarus/Moldova fix pack</li>
+                    <li>Turkey Map</li>
+                    <li>Middle East Expansion</li>
+                    <li>Beyond (by TerraMaps road)</li>
+                    <li>Road to Asia (связка)</li>
+                    <li>China map segment</li>
+                    <li>Australia (OZ map segment)</li>
+                    <li>New Zealand add-on</li>
+                    <li>Alaska / North America segment</li>
+                    <li>Canada add-on</li>
+                    <li>Mexico Extremo</li>
+                    <li>Caribbean Map</li>
+                    <li>Viva Mexico (legacy compat)</li>
+                    <li>South America North</li>
+                    <li>Peru / Andes add-on</li>
+                    <li>Chile / Argentina segment</li>
+                    <li>Ferry connections pack</li>
+                    <li>Road connection fix pack</li>
+                    <li>Map zoom/fix background</li>
+                    <li>Loading order helper</li>
+                    <li>Profile &amp; economy mod</li>
+                    <li>Bonus: готовый профиль игрока</li>
+                  </ol>
+                  <p class="muted small-note">* Список можно отредактировать под ваш точный состав в файле <code>index.html</code>.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion">
+              <button class="accordion__trigger" id="acc-dlc-btn" aria-expanded="false" aria-controls="acc-dlc">
+                <span class="accordion__left">
+                  <span class="accordion__icon">+</span>
+                  <span class="accordion__title">Требуемые DLC</span>
+                </span>
+                <span class="accordion__chev" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </span>
+              </button>
+              <div class="accordion__panel" id="acc-dlc" role="region" aria-labelledby="acc-dlc-btn">
+                <div class="accordion__content">
+                  <p class="card__text" style="margin-top:0">Для корректной работы этой сборки нужны <strong>все DLC для Euro Truck Simulator 2</strong> (все дополнения карт).</p>
+                  <ul class="dlc-grid">
+                    <li>Going East!</li>
+                    <li>Scandinavia</li>
+                    <li>Vive la France!</li>
+                    <li>Italia</li>
+                    <li>Beyond the Baltic Sea</li>
+                    <li>Road to the Black Sea</li>
+                    <li>Iberia</li>
+                    <li>West Balkans</li>
+                    <li>Greece</li>
+                    <li>И остальные DLC карт</li>
+                  </ul>
+                  <div class="notice notice--warn" style="margin-top:16px;">
+                    <div class="notice__icon" aria-hidden="true">!</div>
+                    <div class="notice__body">
+                      <strong>Если у вас нет всех DLC:</strong> скачайте разблокировщик дополнений (DLC Unlocker) и установите его по инструкции на странице.
+                      <br>
+                      <a class="link-accent" href="https://www.playground.ru/euro_truck_simulator_2/cheat/ets_2_dlc_unlocker_razblokirovschik_dopolnenij_1_62_4_2s_steam_nicholaspooh-1660372" target="_blank" rel="noopener">Скачать DLC Unlocker (PlayGround) →</a>
+                    </div>
+                  </div>
+                  <p class="muted small-note">* Без нужных DLC часть карт/участков может не загрузиться.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- BLOCK 2: MEDIA -->
+    <section class="section section--soft" id="media">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>Скриншоты и карта</p>
+            <h2 class="section__title">Как выглядит сборка <span class="text-accent">в игре</span></h2>
+          </div>
+          <p class="section__desc">Скриншоты карты и игры. Нажмите на фото, чтобы открыть его в полном размере.</p>
+        </div>
+
+        <div class="media-layout">
+          <button class="video-card shot-slot" data-full="assets/screen-1.png" data-index="0" aria-label="Открыть скриншот 1">
+            <div class="video-card__screen">
+              <img class="shot-img shot-img--hero" src="assets/screen-1.png" alt="Скриншот сборки 1" loading="lazy">
+            </div>
+          </button>
+
+          <div class="gallery" id="gallery">
+            <button class="gallery__item gallery__item--wide" data-full="assets/screen-2.png" data-index="1" aria-label="Открыть скриншот 2">
+              <img class="shot-img" src="assets/screen-2.png" alt="Скриншот сборки 2" loading="lazy">
+            </button>
+            <button class="gallery__item" data-full="assets/screen-3.png" data-index="2" aria-label="Открыть скриншот 3">
+              <img class="shot-img" src="assets/screen-3.png" alt="Скриншот сборки 3" loading="lazy">
+            </button>
+            <button class="gallery__item" data-full="assets/screen-4.png" data-index="3" aria-label="Открыть скриншот 4">
+              <img class="shot-img" src="assets/screen-4.png" alt="Скриншот сборки 4" loading="lazy">
+            </button>
+            <button class="gallery__item" data-full="assets/screen-5.png" data-index="4" aria-label="Открыть скриншот 5">
+              <img class="shot-img" src="assets/screen-5.png" alt="Скриншот сборки 5" loading="lazy">
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 3: UNPACKER -->
+    <section class="section" id="unpacker">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>Фирменная утилита</p>
+            <h2 class="section__title">Авто-распаковщик, который <span class="text-accent">соберёт всё сам</span></h2>
+          </div>
+          <p class="section__desc">Чтобы вы не мучились с 54 архивами вручную, мы сделали простую программу. Она сама склеит части и выдаст готовую папку.</p>
+        </div>
+
+        <div class="unpacker-grid">
+          <div class="card card--steps">
+            <div class="card__label">Как это работает</div>
+            <h3 class="card__title">3 шага — и готово</h3>
+
+            <div class="steps">
+              <div class="step">
+                <div class="step__num">01</div>
+                <div class="step__body">
+                  <div class="step__title">Сложите всё в одну папку</div>
+                  <p class="step__text">Скачайте все части архива <code>.001</code>–<code>.054</code> в одну пустую папку. Туда же положите файл <code>ETS2-AllWorldMods-Unpacker.exe</code>.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">02</div>
+                <div class="step__body">
+                  <div class="step__title">Запустите распаковщик и ждите</div>
+                  <p class="step__text">Откройте программу, выберите папку для распаковки и нажмите «Начать». <strong>Распаковка может занять много времени</strong> — это нормально, просто дождитесь завершения.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">03</div>
+                <div class="step__body">
+                  <div class="step__title">Перенесите готовую папку в «Документы»</div>
+                  <p class="step__text">После завершения появится готовая папка <code>Euro Truck Simulator 2</code>. Перенесите её в папку <code>Документы</code> (заменив старую, если нужно) и запускайте игру.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="notice notice--info">
+              <div class="notice__icon notice__icon--info" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 8v5m0 3h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <div class="notice__body">
+                Перед запуском убедитесь, что на диске свободно минимум <strong>160 ГБ</strong> и все 54 тома лежат рядом без дублей.
+              </div>
+            </div>
+
+            <div class="unpacker-actions">
+              <a class="btn btn--primary" href="https://github.com/hshajqk710-glitch/ETS2ALLWORLDmods/releases/download/v1.0/ETS2-AllWorldMods-Unpacker.exe" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 19h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Скачать авто-распаковщик (.exe)
+              </a>
+              <span class="unpacker-actions__note">GitHub Releases</span>
+            </div>
+            <p class="muted small-note">Ссылку можно заменить на прямой файл релиза, когда вы загрузите .exe.</p>
+          </div>
+
+          <div class="card card--mock">
+            <div class="mock-window">
+              <div class="mock-window__bar">
+                <div class="mock-window__dots"><span></span><span></span><span></span></div>
+                <div class="mock-window__title">ETS2 ALL WORLD MODS — Распаковщик</div>
+                <div class="mock-window__space"></div>
+              </div>
+              <div class="mock-window__body">
+                <div class="mock-brand">
+                  <div class="mock-brand__logo">E2</div>
+                  <div>
+                    <div class="mock-brand__name">ALL WORLD MODS</div>
+                    <div class="mock-brand__sub">Авто-распаковщик сборки</div>
+                  </div>
+                </div>
+
+                <div class="mock-field">
+                  <label class="mock-label">Папка с архивами</label>
+                  <div class="mock-input">D:\Downloads\ETS2_Combo_62\</div>
+                </div>
+
+                <div class="mock-status-row">
+                  <span class="mock-label">Найдено томов</span>
+                  <span class="mock-badge-ok">54 / 54</span>
+                </div>
+
+                <div class="mock-progress">
+                  <div class="mock-progress__meta">
+                    <span>Распаковка</span>
+                    <span>68%</span>
+                  </div>
+                  <div class="mock-progress__track">
+                    <div class="mock-progress__bar" style="width:68%"></div>
+                  </div>
+                  <div class="mock-progress__sub">Том 37 из 54 • WTS-map-combo-62-full-1.7z.037</div>
+                </div>
+
+                <div class="mock-actions">
+                  <div class="mock-btn mock-btn--primary">Распаковать</div>
+                  <div class="mock-btn">Открыть папку</div>
+                </div>
+
+                <div class="mock-log">
+                  <div><span class="log-ok">[OK]</span> Проверка архивов пройдена</div>
+                  <div><span class="log-ok">[OK]</span> Найдены части .001 – .054</div>
+                  <div><span class="log-wip">[..]</span> Извлечение файлов сборки...</div>
+                </div>
+              </div>
+            </div>
+            <p class="mock-caption">Так выглядит окно программы-распаковщика</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BLOCK 4: INSTALL + DOWNLOAD -->
+    <section class="section section--soft" id="download">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__dot"></span>Установка и скачивание</p>
+            <h2 class="section__title">Скачайте правильно — <span class="text-accent">и всё заработает</span></h2>
+          </div>
+          <p class="section__desc">Сначала прочитайте инструкцию. Это сэкономит время и убережёт от ошибок при распаковке.</p>
+        </div>
+
+        <div class="download-layout">
+          <div class="card card--install">
+            <div class="card__label">Инструкция</div>
+            <h3 class="card__title">Как установить сборку</h3>
+            <ol class="install-list">
+              <li>
+                <span class="install-list__num">1</span>
+                <div class="install-list__body">
+                  <strong>Скачайте все части в одну папку</strong>
+                  <p>Из Telegram-канала скачайте все 54 файла (<code>.001</code>–<code>.054</code>) в одну пустую папку. Не распаковывайте их вручную.</p>
+                </div>
+              </li>
+              <li>
+                <span class="install-list__num">2</span>
+                <div class="install-list__body">
+                  <strong>Положите рядом программу-распаковщик</strong>
+                  <p>Скачайте <a class="link-accent" href="#unpacker">авто-распаковщик</a> и положите его в ту же папку, где лежат все 54 части.</p>
+                </div>
+              </li>
+              <li>
+                <span class="install-list__num">3</span>
+                <div class="install-list__body">
+                  <strong>Запустите распаковщик и дождитесь окончания</strong>
+                  <p>Откройте программу и нажмите «Начать распаковку». Она сама всё склеит и распакует.</p>
+                </div>
+              </li>
+              <li>
+                <span class="install-list__num">4</span>
+                <div class="install-list__body">
+                  <strong>Перенесите готовую папку в «Документы»</strong>
+                  <p>После завершения возьмите готовую папку <code>Euro Truck Simulator 2</code> и перенесите её в <code>Документы</code>. Если у вас есть свои старые сохранения — сделайте их копию заранее.</p>
+                </div>
+              </li>
+              <li>
+                <span class="install-list__num">5</span>
+                <div class="install-list__body">
+                  <strong>Запустите игру</strong>
+                  <p>Откройте ETS2 и выберите готовый профиль. Можно ехать.</p>
+                </div>
+              </li>
+            </ol>
+
+            <div class="notice notice--warn" style="margin-top:20px;">
+              <div class="notice__icon" aria-hidden="true">!</div>
+              <div class="notice__body">
+                <strong style="font-size:16px;">Распаковка может занять много времени.</strong><br>
+                Это нормально для сборки такого размера. Не закрывайте программу и не выключайте компьютер, пока распаковка не завершится.
+              </div>
+            </div>
+          </div>
+
+          <div class="card card--download">
+            <div class="card__label">Файлы сборки</div>
+            <h3 class="card__title">Скачать через Telegram</h3>
+            <p class="card__text">Все 54 части сборки лежат в Telegram-канале. Перед переходом прочитайте предупреждение — оно объясняет, как правильно всё скачать и распаковать.</p>
+
+            <div class="download-meta">
+              <div class="download-meta__item">
+                <span class="download-meta__k">Формат</span>
+                <span class="download-meta__v">.001 – .054</span>
+              </div>
+              <div class="download-meta__item">
+                <span class="download-meta__k">Объём</span>
+                <span class="download-meta__v">103 ГБ</span>
+              </div>
+              <div class="download-meta__item">
+                <span class="download-meta__k">Канал</span>
+                <span class="download-meta__v">Telegram</span>
+              </div>
+            </div>
+
+            <div class="tg-warning" id="tg-warning" aria-hidden="true">
+              <div class="tg-warning__head">
+                <span class="tg-warning__badge">!</span>
+                <div class="tg-warning__title">ВНИМАНИЕ! ПЕРЕД СКАЧИВАНИЕМ ПРОЧИТАЙТЕ:</div>
+              </div>
+              <ul class="tg-warning__list">
+                <li>Скачайте из канала <strong>ВСЕ 54 части</strong> (с <code>.001</code> по <code>.054</code>) <strong>БЕЗ ДУБЛЕЙ</strong> (проверьте, чтобы не было повторов и файлов со скобками <code>(1)</code> в имени).</li>
+                <li>Положите все 54 части в <strong>одну пустую папку</strong> и <strong>НЕ РАСПАКОВЫВАЙТЕ ВРУЧНУЮ!</strong></li>
+                <li>Скачайте нашу <a class="link-accent" href="#unpacker">программу-распаковщик</a>, положите её <strong>в ту же папку</strong> рядом с архивами и запустите.</li>
+                <li>Дождитесь окончания — программа сама всё склеит и выдаст готовую папку <code>Euro Truck Simulator 2</code>. <strong style="font-size:1.1em;">Распаковка может занять много времени — это нормально, не закрывайте программу.</strong></li>
+                <li>После этого перенесите готовую папку <code>Euro Truck Simulator 2</code> в <code>Документы</code>.</li>
+              </ul>
+            </div>
+
+            <button id="tg-download-btn" class="btn btn--telegram" type="button" data-state="initial" data-tg-url="https://t.me/+AMRGGCxFYCs4MGYy">
+              <span class="btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M21.8 4.6 2.9 11.9c-1.3.5-1.3 1.2-.2 1.6l4.8 1.5 1.9 5.8c.2.6.1.9.8.9.5 0 .8-.2 1.1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5zM9.4 14.7l9.7-6.1c.5-.3.9-.1.6.2l-8 7.2-.3 3.4-2-4.7z"/></svg>
+              </span>
+              <span class="btn__label">Скачать сборку из Telegram</span>
+            </button>
+            <p class="download-hint" id="tg-hint">Нажмите кнопку — сначала откроется важное предупреждение.</p>
+
+            <div class="download-note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5m0 3h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <span>Ссылка на канал настраивается в файле <code>index.html</code> (атрибут <code>data-tg-url</code>).</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="brand brand--footer">
+          <span class="brand__mark">E2</span>
+          <span class="brand__text">
+            <span class="brand__title">ALL WORLD MODS</span>
+            <span class="brand__sub">Euro Truck Simulator 2</span>
+          </span>
+        </div>
+        <p class="footer__copy">Неофициальная фанатская сборка карт для Euro Truck Simulator 2. Все названия модов принадлежат их авторам.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#about">О сборке</a>
+        <a href="#media">Видео</a>
+        <a href="#unpacker">Распаковщик</a>
+        <a href="#download">Скачать</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightbox-close" type="button" aria-label="Закрыть">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" type="button" aria-label="Предыдущий скриншот">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M15 18 9 12l6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+      <div class="lightbox__counter" id="lightbox-counter"></div>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightbox-next" type="button" aria-label="Следующий скриншот">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

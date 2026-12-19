@@ -90,73 +90,57 @@
                 <div class="poster-art__map" aria-hidden="true">
                   <svg viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img">
                     <defs>
-                      <linearGradient id="pSky" x1="0" x2="0" y1="0" y2="1">
-                        <stop offset="0%" stop-color="#1e3f5f"/>
-                        <stop offset="100%" stop-color="#0b1520"/>
+                      <linearGradient id="bgG" x1="0" x2="1" y1="0" y2="1">
+                        <stop offset="0%" stop-color="#16273a"/>
+                        <stop offset="100%" stop-color="#0b121b"/>
                       </linearGradient>
-                      <linearGradient id="pRoad" x1="0" x2="0" y1="0" y2="1">
-                        <stop offset="0%" stop-color="#3a3f46"/>
-                        <stop offset="100%" stop-color="#171a1f"/>
-                      </linearGradient>
-                      <radialGradient id="pGlow" cx="50%" cy="30%" r="60%">
-                        <stop offset="0%" stop-color="#f0a34a" stop-opacity="0.35"/>
+                      <radialGradient id="glowA" cx="30%" cy="25%" r="55%">
+                        <stop offset="0%" stop-color="#f0a34a" stop-opacity="0.28"/>
                         <stop offset="100%" stop-color="#f0a34a" stop-opacity="0"/>
                       </radialGradient>
-                      <filter id="soft"><feGaussianBlur stdDeviation="1.5"/></filter>
+                      <radialGradient id="glowB" cx="75%" cy="75%" r="45%">
+                        <stop offset="0%" stop-color="#6ea8ff" stop-opacity="0.12"/>
+                        <stop offset="100%" stop-color="#6ea8ff" stop-opacity="0"/>
+                      </radialGradient>
                     </defs>
-                    <rect width="800" height="520" fill="url(#pSky)"/>
-                    <rect width="800" height="520" fill="url(#pGlow)"/>
-                    <!-- stars/dots -->
-                    <g fill="#d7e8fb" opacity="0.45">
-                      <circle cx="70" cy="60" r="1.5"/><circle cx="180" cy="40" r="1"/><circle cx="340" cy="75" r="1.5"/><circle cx="560" cy="35" r="1"/><circle cx="700" cy="80" r="1.5"/><circle cx="640" cy="120" r="1"/>
+                    <rect width="800" height="520" fill="url(#bgG)"/>
+                    <rect width="800" height="520" fill="url(#glowA)"/>
+                    <rect width="800" height="520" fill="url(#glowB)"/>
+
+                    <!-- subtle grid -->
+                    <g stroke="#ffffff" stroke-width="1" opacity="0.05">
+                      <path d="M0 130H800M0 260H800M0 390H800M160 0V520M320 0V520M480 0V520M640 0V520"/>
                     </g>
-                    <!-- distant terrain -->
-                    <path d="M0 260 L90 220 L180 245 L290 190 L390 225 L500 170 L620 210 L720 180 L800 200 L800 520 L0 520 Z" fill="#152538"/>
-                    <path d="M0 310 L120 280 L240 300 L360 255 L470 285 L590 245 L700 275 L800 255 L800 520 L0 520 Z" fill="#101d2c"/>
-                    <!-- route lines on map -->
-                    <g fill="none" stroke="#f0a34a" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 8" opacity="0.85">
-                      <path d="M120 360 C 220 320, 340 330, 420 290 S 600 250, 700 280"/>
-                      <path d="M420 290 C 430 340, 460 370, 520 390"/>
-                      <path d="M250 340 C 260 390, 280 420, 320 440"/>
+
+                    <!-- route lines -->
+                    <g fill="none" stroke="#f0a34a" stroke-width="2.5" stroke-linecap="round" opacity="0.7">
+                      <path d="M90 390 C 180 340, 260 360, 340 290 S 500 200, 620 250" />
+                      <path d="M340 290 C 360 350, 420 390, 520 400" opacity="0.45"/>
+                      <path d="M620 250 C 670 280, 700 330, 710 390" opacity="0.45"/>
                     </g>
-                    <g fill="#ffcc7a" stroke="#fff" stroke-width="1.5">
-                      <circle cx="120" cy="360" r="5"/><circle cx="420" cy="290" r="5"/><circle cx="700" cy="280" r="5"/>
-                      <circle cx="520" cy="390" r="5"/><circle cx="320" cy="440" r="5"/>
+                    <g fill="#ffcc7a">
+                      <circle cx="90" cy="390" r="5"/><circle cx="340" cy="290" r="5"/><circle cx="620" cy="250" r="6"/>
+                      <circle cx="520" cy="400" r="4" opacity="0.8"/><circle cx="710" cy="390" r="4" opacity="0.8"/>
                     </g>
-                    <!-- road -->
-                    <rect x="0" y="405" width="800" height="115" fill="url(#pRoad)"/>
-                    <g fill="#e8bf63" opacity="0.75">
-                      <rect x="30" y="458" width="70" height="5" rx="2"/>
-                      <rect x="140" y="458" width="70" height="5" rx="2"/>
-                      <rect x="250" y="458" width="70" height="5" rx="2"/>
-                      <rect x="360" y="458" width="70" height="5" rx="2"/>
-                      <rect x="470" y="458" width="70" height="5" rx="2"/>
-                      <rect x="580" y="458" width="70" height="5" rx="2"/>
-                      <rect x="690" y="458" width="70" height="5" rx="2"/>
+                    <g fill="none" stroke="#ffcc7a" stroke-width="1.5" opacity="0.35">
+                      <circle cx="340" cy="290" r="14"/><circle cx="620" cy="250" r="16"/>
                     </g>
-                    <!-- truck -->
-                    <g transform="translate(210,300)">
-                      <rect x="0" y="45" width="240" height="72" rx="6" fill="#d14a3a"/>
-                      <rect x="10" y="55" width="200" height="10" rx="2" fill="#b33a2d"/>
-                      <rect x="220" y="12" width="120" height="105" rx="8" fill="#e05a4a"/>
-                      <rect x="236" y="26" width="58" height="36" rx="4" fill="#b9def5"/>
-                      <rect x="300" y="26" width="24" height="36" rx="4" fill="#9fcce8"/>
-                      <rect x="322" y="74" width="20" height="12" rx="3" fill="#ffe08a"/>
-                      <rect x="224" y="74" width="10" height="30" rx="2" fill="#c44a3d"/>
-                      <circle cx="75" cy="122" r="28" fill="#1a1d22"/><circle cx="75" cy="122" r="12" fill="#8a9199"/>
-                      <circle cx="270" cy="122" r="28" fill="#1a1d22"/><circle cx="270" cy="122" r="12" fill="#8a9199"/>
-                      <circle cx="330" cy="122" r="28" fill="#1a1d22"/><circle cx="330" cy="122" r="12" fill="#8a9199"/>
-                    </g>
-                    <!-- top label -->
-                    <text x="400" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#c9d8e8" letter-spacing="8">EURO TRUCK SIMULATOR 2</text>
-                    <text x="400" y="130" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="78" fill="#f5f7fa" letter-spacing="2">ALL WORLD</text>
-                    <text x="400" y="200" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="86" fill="#f0a34a" letter-spacing="6">MODS</text>
-                    <rect x="285" y="222" width="230" height="44" rx="8" fill="rgba(0,0,0,0.35)" stroke="#f0a34a" stroke-width="1.5"/>
-                    <text x="400" y="252" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#fff" letter-spacing="5">COMBO • 62 КАРТЫ</text>
+
+                    <!-- big number -->
+                    <text x="400" y="210" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="170" fill="#f4f7fb" letter-spacing="-4">62</text>
+                    <text x="400" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#f0a34a" letter-spacing="14">КАРТЫ МИРА</text>
+
+                    <!-- bottom label -->
+                    <text x="400" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#9fb0c4" letter-spacing="6">EURO TRUCK SIMULATOR 2 • ALL WORLD MODS</text>
+
+                    <!-- corner accents -->
+                    <path d="M40 40 H110 M40 40 V110" stroke="#f0a34a" stroke-width="2" fill="none" opacity="0.6"/>
+                    <path d="M760 480 H690 M760 480 V410" stroke="#f0a34a" stroke-width="2" fill="none" opacity="0.6"/>
                   </svg>
                 </div>
               </div>
             </div>
+
             <div class="poster-card__meta">
               <span class="meta-pill"><span class="meta-pill__dot"></span>Сборка готова к установке</span>
               <span class="meta-pill meta-pill--muted">v1.62.x</span>
